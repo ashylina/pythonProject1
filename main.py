@@ -3,7 +3,7 @@ import json
 import os
 
 # 1. 主题和颜色
-ctk.set_appearance_mode("Light")  # 模式跟随系统
+ctk.set_appearance_mode("system")  # 模式跟随系统
 ctk.set_default_color_theme("dark-blue")  # 主题色
 
 # 2. 主窗口
@@ -58,7 +58,6 @@ def save_data():
 task_labels = []
 
 
-# 标签
 def newtask_labels(task_text):
     task_card = ctk.CTkFrame(task_list_frame, fg_color="#B8C9A0", corner_radius=10, width=330, height=40)
     task_card.pack_propagate(False)
